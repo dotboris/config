@@ -23,6 +23,9 @@
       ".claude/settings.local.json"
       ".claude/worktrees/"
     ];
+    programs.gh.extensions = [
+      pkgs.gh-stack
+    ];
 
     # There's an automation that keeps editing / replacing this file.
     # It all ends up working out so it's probably fine.
