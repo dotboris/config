@@ -139,6 +139,7 @@
 
     programs.nushell = {
       enable = true;
+      loadSessionVariables = true; # new default in 26.11
     };
 
     programs.tmux = {
