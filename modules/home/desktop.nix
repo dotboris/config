@@ -8,7 +8,9 @@
       ps = [
         pkgs.chromium
         pkgs.firefox
+        pkgs.gimp
         pkgs.keepassxc
+        pkgs.inkscape
         pkgs.libreoffice-qt-stable
         pkgs.jellyfin-desktop
         pkgs.nextcloud-client
